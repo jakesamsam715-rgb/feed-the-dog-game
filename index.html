@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feed The Dog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-screen">
+        <!-- Top HUD: Room Name, Inventory, and Debug Toggle -->
+        <div id="top-hud">
+            <span id="room-title">Bedroom</span>
+            <div id="hud-right">
+                <span id="inventory">Inventory: Empty</span>
+                <button id="debug-btn" title="Show/Hide Invisible Hitboxes">Boxes: OFF</button>
+            </div>
+        </div>
+
+        <!-- Room Background -->
+        <img id="room-bg" src="bedroom.png" alt="Room Background">
+
+        <!-- Container for Invisible Hitboxes & Sprites -->
+        <div id="hotspots-layer"></div>
+
+        <!-- Player Sprite -->
+        <img id="player" src="player.png" alt="Player" style="left: 50%; top: 75%;">
+
+        <!-- Navigation Arrows -->
+        <div id="nav-controls"></div>
+
+        <!-- Retro Dialogue Box -->
+        <div id="dialogue-box">Time to feed the dog. Where did I put that bone?</div>
+
+        <!-- Hidden Jumpscare Overlay -->
+        <div id="jumpscare-overlay" class="hidden">
+            <div id="jumpscare-text">boss I just want bones don't run away seriously....</div>
+            <img id="jumpscare-img" src="jumpscare.png" alt="Jumpscare">
+        </div>
+
+        <!-- Jumpscare Audio -->
+        <audio id="scream-audio" src="scream.mp3" preload="auto"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
